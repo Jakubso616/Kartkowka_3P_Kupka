@@ -26,10 +26,13 @@
             fabryka.oddajPrezentDziecku(prezent);
             dziecko.otrzymajPrezent(prezent2);
             fabryka.oddajPrezentDziecku(prezent2);
-
+            Console.WriteLine("W fabryce mamy" + fabryka.wszystkieprezenty.Count()+"prezentów");
 
 
             //STATIC
+            //policz ile jest prezentów jest utworzonych 
+            /*policz ile jest prezentow w fabryce */
+            //zablokuj możliwosc tworzenia obiektow klasy Osoba 
             //ABSTRACT
 
 

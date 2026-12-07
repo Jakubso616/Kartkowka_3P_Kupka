@@ -8,11 +8,13 @@ namespace kartkowka
     {
         private String nazwa;
         private String kategoria;
+        public static int ilePrezentow = 0;
 
         public Prezent(string nazwa, string kategoria)
         {
             this.nazwa = nazwa;
             this.kategoria = kategoria;
+            ilePrezentow++;
         }
 
         public override string ToString()
