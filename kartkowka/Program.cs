@@ -23,7 +23,14 @@
             dziecko.wypiszWszystko();
             Console.WriteLine("po mikołajkach");
             dziecko.otrzymajPrezent(prezent);
+            fabryka.oddajPrezentDziecku(prezent);
             dziecko.otrzymajPrezent(prezent2);
+            fabryka.oddajPrezentDziecku(prezent2);
+
+
+
+            //STATIC
+            //ABSTRACT
 
 
         }
