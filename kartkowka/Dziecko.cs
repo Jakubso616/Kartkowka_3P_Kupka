@@ -28,5 +28,20 @@ namespace kartkowka
             listOtrzymanychPrezentow.Add(prezent);
 
         }
+        public void wypiszWszystko()
+        {
+            Console.WriteLine("Imie: " + imie);
+            Console.WriteLine("Nazwisko" + nazwisko);
+            Console.WriteLine("Lista do św.Mikołaja:");
+            foreach (Prezent prezent1 in listdoSwMikolaja)
+            {
+                Console.WriteLine(prezent1);
+            }
+            Console.WriteLine("Otrzymane prezentы:");
+            foreach (Prezent prezent in listOtrzymanychPrezentow)
+            {
+                Console.WriteLine( prezent);
+            }
+        }
     }
 }
