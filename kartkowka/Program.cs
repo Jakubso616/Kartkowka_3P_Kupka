@@ -17,6 +17,14 @@
             fabryka.dodajPrezent(prezent3);
             fabryka.wypiszWszystkiePrezenty();
 
+            Dziecko dziecko = new Dziecko ("Jan", "Rzeźnik");
+            Console.WriteLine("przed mikołajkami");
+            dziecko.dodajPrezentDoListy(prezent);
+            dziecko.wypiszWszystko();
+            Console.WriteLine("po mikołajkach");
+            dziecko.otrzymajPrezent(prezent);
+            dziecko.otrzymajPrezent(prezent2);
+
 
         }
     }
